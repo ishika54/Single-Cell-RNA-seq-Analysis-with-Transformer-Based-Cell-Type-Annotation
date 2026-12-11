@@ -1,9 +1,20 @@
-__pycache__/ 
-.ipynb_checkpoints/ 
-cache/ 
-data/ 
-*.h5ad 
-*.npy 
-*.pt 
-*.log 
-.env
+# Python environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# IDE
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets excluded from GitHub
+data/PBMC/X_train.npy
+data/PBMC/X_test.npy
+data/PBMC/pbmc68k.h5ad
